@@ -1,4 +1,4 @@
-#  POP3 Email Server and Client
+## POP3 Email Server and Client
 
 **Author:** Krsto Zarić  
 **Index:** RA229/2020  
@@ -7,7 +7,7 @@
 
 ---
 
-##  Project Description
+## Project Description
 
 This project demonstrates the implementation of a **POP3 email communication system**, consisting of a **server** and a **client** application, developed in **Microsoft Visual C++**.
 
@@ -17,7 +17,7 @@ The project was created as part of the course *“Computer Networks and Inter-Co
 
 ---
 
-##  System Overview
+## System Overview
 
 The system includes two main modules:
 
